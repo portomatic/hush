@@ -19,7 +19,7 @@ jobs:
 
   ui:
     name: UI tests
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - uses: actions/checkout@v2
